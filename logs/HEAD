@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 c7cce2e0e6a2bbb86cd452b0991a59958a5f7435 Nauanuly Maksat <maksatnauan@gmail.com> 1796820427 +0500	commit (initial): init go module and project structure
+c7cce2e0e6a2bbb86cd452b0991a59958a5f7435 c0c1920e0540d95bf1534be617b41089404d06df Nauanuly Maksat <maksatnauan@gmail.com> 1796976596 +0500	commit: implement library package with book operations and menu
+c0c1920e0540d95bf1534be617b41089404d06df 0000000000000000000000000000000000000000 Nauanuly Maksat <maksatnauan@gmail.com> 1796976780 +0500	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 c0c1920e0540d95bf1534be617b41089404d06df Nauanuly Maksat <maksatnauan@gmail.com> 1796976780 +0500	Branch: renamed refs/heads/master to refs/heads/main
+c0c1920e0540d95bf1534be617b41089404d06df ea37feccbda2f98d086c7e3e90006e4d2f2d3247 Nauanuly Maksat <maksatnauan@gmail.com> 1796994304 +0500	commit: implement shapes package with Shape interface and area/perimeter methods
