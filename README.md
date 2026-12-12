@@ -62,4 +62,4 @@ assignment1/
 ---
 
 ## AI Usage
-I used only Gemini to understand the Go programming language and the requirements of Assignment 1. First, I learned how all the functions, structs, interfaces, maps, and slices work in Go. After seeing how the structure works, I wrote all the code myself—honestly, without any jokes. Finally, I understand 100% of the assignment functions and about 90% of how the code works under the hood.
+I used only Gemini to understand the Go programming language and the requirements of Assignment 1. First, I learned how all the functions, structs, interfaces, maps, and slices work in Go. After seeing how the structure works, I wrote all the code myself—honestly, without any jokes. Finally, I understand 100% of the assignment functions and about 90% of how the code works under the hood.I can after this assgnment explain all part code 
